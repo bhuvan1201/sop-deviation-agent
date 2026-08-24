@@ -49,8 +49,8 @@ seeing exactly which structural check or SOP-citation check failed on any given 
 
 | Version | Pass rate |
 |---|---|
-| baseline (v0) | _run it and fill in_ |
-| improved (v1) | _run it and fill in_ |
+| baseline (v0) | 0% (0/10) |
+| improved (v1) | 90% (9/10) |
 
 (Intentionally left blank here — filled in from an actual run, not estimated.)
 

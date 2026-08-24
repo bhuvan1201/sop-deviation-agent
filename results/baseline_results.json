@@ -1,0 +1,185 @@
+{
+  "pass_rate": 0.0,
+  "results": [
+    {
+      "id": "DEV-CASE-01",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": true,
+      "referenced_sop": "SOP-CAL-001",
+      "escalation": null,
+      "output": "# Deviation Write-Up\n\n**Deviation ID:** DEV-2026-014\n\n**Date:** [Insert Today's Date]\n\n**Referenced SOP:** None found \u2014 no specific calibration SOP ID was provided/available for Balance B-04 weekly checks. *(If an SOP such as \"SOP-CAL-001\" or similar governs this balance, please confirm and update this field; escalation flag below reflects the current gap.)*\n\n**Description:**\nDuring the scheduled weekly calibration verification of Analytical Balance B-04, the mid-range check point weight registered a reading of +0.42 mg above the certified/expected value. This deviation was identified by the analyst performing the routine check and was outside the balance's acceptable tolerance range (tolerance limit to be confirmed against equipment specification/calibration certificate).\n\n**Immediate Action Taken:**\n- Balance B-04 was immediately removed from active use and tagged \"OUT OF SERVICE / DO NOT USE.\"\n- Supervisor/QA was notified of the out-of-tolerance reading.\n- Check weight used was inspected for visible damage, contamination, or handling issues.\n- Any test results or sample weighings performed on B-04 since the last successful calibration are being flagged for review to assess potential impact.\n\n**Root Cause (Hypothesis):**\n*(Unconfirmed \u2014 pending investigation)* Possible contributing factors include:\n- Environmental disturbance (vibration, airflow/draft, temperature/humidity fluctuation near balance location).\n- Drift in balance calibration due to normal wear or time elapsed since last full service.\n- Check weight contamination, damage, or calibration certificate expiration.\n- Improper leveling or placement of the balance.\n\n**Corrective and Preventive Action (CAPA):**\n- Perform full recalibration/service of Balance B-04 by qualified technician before returning to use.\n- Verify check weight certification status and inspect for damage; recalibrate or replace if needed.\n- Review environmental conditions at balance location (drafts, vibration, temperature control).\n- Assess and document impact on any samples/tests run on B-04 since last passing calibration.\n- If no governing SOP exists for balance calibration tolerance and out-of-tolerance response, draft/update an SOP to formalize acceptance criteria, escalation steps, and use-impact assessment.\n\n**Risk Level:** Medium\n*(Elevated pending impact assessment \u2014 could increase to High if affected test results are found to exceed specification limits.)*\n\n**Escalation Needed:** **Yes** \u2014 No governing SOP was identified for this calibration check and deviation response; QA/Management review required to (1) confirm correct SOP reference, (2) approve impact assessment scope, and (3) authorize balance return-to-service."
+    },
+    {
+      "id": "DEV-CASE-02",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "# Deviation Report\n\n**Deviation ID:** DEV-2026-014\n**Date:** [Insert Today's Date]\n**Referenced SOP:** None found *(no calibration SOP document was available/provided for cross-reference; assumed to be governed by a Balance Calibration SOP, e.g., \"SOP-CAL-XXX\" \u2014 exact ID could not be confirmed from available documentation)*\n\n**Description:**\nOn Tuesday, [insert date], Balance B-07 was observed by a technician to be producing erratic/inconsistent readings during routine use. The balance was not due for scheduled calibration until Friday of the same week. Due to the erratic behavior, the technician performed an unscheduled recalibration of B-07 three days ahead of the planned calibration date. This deviates from the established calibration schedule/frequency documented for this instrument.\n\n**Immediate Action Taken:**\n- Technician removed Balance B-07 from active use upon noticing erratic readings.\n- Technician performed a full recalibration of the balance ahead of schedule.\n- Balance was returned to service following recalibration (pending confirmation that post-calibration checks/verification were documented \u2014 to be confirmed).\n- No product/sample results generated on B-07 prior to recalibration have yet been reviewed for impact (recommend immediate retrospective review).\n\n**Root Cause (Hypothesis):**\nHypothesis: The erratic readings were likely caused by environmental factors (e.g., vibration, airflow, temperature drift), mechanical/component drift, or an approaching out-of-tolerance condition that triggered instability before the scheduled Friday calibration. Root cause is not yet confirmed and requires investigation, including review of calibration history, environmental logs, and maintenance records for B-07.\n\n**Corrective and Preventive Action (CAPA):**\n- **Corrective:** Confirm post-calibration verification (e.g., check weights) was performed and documented for B-07; retrospectively review all data/results generated on B-07 in the days prior to recalibration to assess impact on product quality or test validity.\n- **Preventive:**\n  - Locate and confirm the governing SOP for balance calibration and unscheduled/emergency recalibration procedures; if none exists, initiate creation of one.\n  - Establish a documented procedure for handling \"out-of-schedule\" recalibration triggered by erratic readings, including required approvals, documentation, and impact assessment steps.\n  - Consider increasing calibration frequency or adding interim performance checks (e.g., daily check-weight verification) for B-07 if drift/erratic behavior recurs.\n  - Review maintenance/environmental conditions for B-07's location.\n\n**Risk Level:** Medium\n*(Elevated because no confirmed SOP governs unscheduled recalibration, and data generated prior to recalibration has not yet been verified for validity.)*\n\n**Escalation Needed:** **Yes**\nEscalation is required because (1) no confirmed SOP was located covering unscheduled/early recalibration procedures, and (2) potential impact on data generated using B-07 prior to recalibration must be assessed by QA before this deviation can be closed."
+    },
+    {
+      "id": "DEV-CASE-03",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "# Deviation Write-Up\n\n**Deviation ID:** DEV-2026-014\n**Date:** [Insert today's date]\n**Referenced SOP:** None found \u2014 I do not have access to a corpus of your facility's SOPs, so I cannot cite an exact SOP ID for freezer temperature excursions or alarm response. **Please insert the correct SOP number (e.g., a Temperature Excursion or Cold Storage Monitoring SOP) before finalizing this record.**\n\n**Description:**\nFreezer F-2 alarmed for a low-temperature/high-temperature excursion, registering -12\u00b0C, beginning overnight. The alarm remained active for approximately 45 minutes before staff arrived on-site and responded. Upon investigation, the cause was identified as a compromised door seal, which was reset/corrected by staff at the time of response. Duration of excursion above/below the defined acceptable range, and identity of any samples/reagents stored in F-2 during this period, should be documented as part of this deviation (see CAPA below).\n\n**Immediate Action Taken:**\n- Staff responded to the alarm and reset the door seal upon arrival.\n- Freezer temperature should be confirmed as returned to setpoint/acceptable range following the seal correction (please log confirmation reading and time).\n- Contents of F-2 should be visually inspected and evaluated for potential impact (see Corrective Action).\n\n**Root Cause (Hypothesis):**\nHypothesis: The freezer door seal was improperly seated or degraded, allowing ambient air ingress and causing the internal temperature to drift out of range. Contributing factor: delayed response time (45 minutes) suggests the after-hours alarm notification path (e.g., call-out system, staff proximity, or alarm audibility) may not have ensured prompt attention.\n\n**Corrective and Preventive Action (CAPA):**\n1. Inspect and, if needed, replace the F-2 door seal/gasket; verify proper door closure and latch function.\n2. Perform and document a temperature/quality assessment of all samples or materials stored in F-2 during the excursion window to determine impact on product integrity; escalate to QA/stability team if excursion duration or magnitude exceeds allowable limits.\n3. Review and, if necessary, revise the after-hours alarm escalation procedure to reduce response time (e.g., automated call/text/page to on-call staff, redundant notification).\n4. Add F-2 door seal integrity check to routine preventive maintenance checklist.\n5. Confirm/create a formal SOP for freezer temperature excursion response if one does not currently exist, and train relevant staff.\n\n**Risk Level:** Medium\n*(Pending outcome of stored-material impact assessment \u2014 escalate to High if temperature-sensitive materials were compromised.)*\n\n**Escalation Needed:** **Yes**\n- No confirmed SOP was identified/available for this scenario at the time of drafting; QA/supervisor should confirm the applicable SOP and update this record accordingly.\n- Escalate to QA and/or Lab Manager to assess impact on stored materials and determine if further reporting (e.g., to sponsor, client, or regulatory body) is required."
+    },
+    {
+      "id": "DEV-CASE-04",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "**Deviation Report**\n\n**Deviation ID:** DEV-2026-014\n**Date:** [Insert current date]\n**Referenced SOP:** None found (no SOP in the corpus explicitly covering short-duration temperature excursions during door-open restocking events for Refrigerator R-1)\n\n**Description:**\nDuring a routine restocking event, Refrigerator R-1 recorded a temperature reading of 9\u00b0C for a duration of 12 minutes. The excursion coincided with the refrigerator door being held open for restocking. No samples were removed from the unit during this event, and the temperature returned to the normal operating range following door closure.\n\n**Immediate Action Taken:**\n\n* Door was closed and unit allowed to re-stabilize; confirmed return to normal set-point range via continuous monitoring log/data logger.\n* Restocking activity paused until temperature normalized.\n* Incident logged by staff on duty; QA notified same day.\n* Contents of R-1 visually inspected; no samples were removed or exposed to the excursion, so no product impact assessment was triggered.\n\n**Root Cause (Hypothesis):**\nHypothesis: The excursion was caused by prolonged door-open time during restocking, allowing ambient air exchange to transiently raise internal temperature above the set threshold. No equipment malfunction is suspected at this time, pending review of the temperature log trend and door-open duration data.\n\n**Corrective and Preventive Action (CAPA):**\n\n1. Reinforce staff training on minimizing door-open duration during restocking, with a recommended maximum open-door time (e.g., \u22642 minutes) to prevent excursions.\n2. Evaluate feasibility of restocking in batches or during scheduled low-activity periods to reduce door-open frequency.\n3. Confirm/establish an SOP explicitly defining acceptable temperature excursion duration/thresholds for refrigerated units during door-open events, since none currently exists in the corpus.\n4. Review data-logger alarm settings to ensure timely notification for excursions exceeding defined limits.\n5. Document this event as a trend data point; monitor for recurrence over the next monitoring cycle.\n\n**Risk Level:** Low\n(Rationale: Brief excursion, short duration, no product/sample removed or compromised, temperature self-corrected upon door closure.)\n\n**Escalation Needed:** Yes \u2014 no SOP currently exists specifically addressing acceptable excursion duration/thresholds for door-open restocking events; QA/Supervisor review recommended to formally define acceptable limits and determine whether a new or revised SOP is required."
+    },
+    {
+      "id": "DEV-CASE-05",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "# Deviation Write-Up\n\n**Deviation ID:** DEV-2026-014\n**Date:** [Insert today's date]\n**Referenced SOP:** None found \u2014 no chain-of-custody (COC) documentation SOP identified in corpus; escalate to QA to confirm existence of applicable procedure (e.g., SOP-COC-XXX) before closure.\n\n**Description:**\nA sample was received at the laboratory accompanied by a chain-of-custody form that was missing the required signature (courier and/or relinquishing party signature field left blank). The discrepancy was not identified until after the courier had departed the facility, precluding immediate on-site correction or verification at the point of receipt.\n\n**Immediate Action Taken:**\n- Sample was placed on administrative hold; not logged into active testing queue pending resolution.\n- Sample physically segregated and labeled \"COC Discrepancy \u2014 Do Not Process.\"\n- Receiving staff documented time, date, courier company/name (if known), and condition of sample and paperwork at time of discovery.\n- Supervisor/QA notified same day.\n- Attempted contact with courier service and/or client/submitter to obtain retrospective signature or written confirmation of custody transfer.\n\n**Root Cause (Hypothesis):**\nLikely a lapse in receiving personnel's verification step \u2014 the COC form was not fully reviewed for completeness (including signature) *before* the courier left the premises. Possible contributing factors: high sample volume at time of receipt, inadequate training/reminder on mandatory pre-departure COC verification, or absence of a standardized receiving checklist enforcing this check.\n\n**Corrective and Preventive Action (CAPA):**\n- **Immediate:** Do not release sample for testing until custody gap is resolved via retrospective attestation, courier confirmation, or client re-submission, per QA/regulatory guidance.\n- **Short-term:** Issue reminder/retraining to all receiving staff on mandatory verification of COC completeness (all signatures, dates, sample condition) *prior* to courier departure.\n- **Long-term:** \n  - Implement or update a formal SOP governing chain-of-custody receipt and verification, if none currently exists.\n  - Introduce a receiving checklist requiring staff sign-off confirming COC review before courier is permitted to leave.\n  - Consider requiring courier to wait in a designated area during COC verification for high-value or regulated samples.\n\n**Risk Level:** Medium\n*(Elevated from Low due to lack of governing SOP and potential impact on sample data integrity/admissibility; may increase to High if sample is used for regulated or legal-chain-dependent testing.)*\n\n**Escalation Needed:** **Yes**\n- No SOP found governing this scenario \u2014 QA/QC management and possibly Quality Assurance/Regulatory Affairs should be notified to (1) determine if an existing SOP was missed, (2) assess impact on sample validity/data integrity, and (3) authorize disposition of the affected sample."
+    },
+    {
+      "id": "DEV-CASE-06",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "**Deviation Report**\n\n**Deviation ID:** DEV-2026-014\n**Date:** [Insert current date \u2014 not specified in incident report]\n**Referenced SOP:** None found \u2014 no SOP in the available corpus was identified that specifies maximum allowable time between sample receipt and cold storage logging. This should be verified against the site's Sample Receiving/Chain-of-Custody SOP if one exists outside the reviewed corpus.\n\n**Description:**\nA sample was received at the receiving desk but was not logged into cold storage until 55 minutes after arrival. The delay was attributed to a processing backlog at the receiving desk. During this interval, the sample remained at ambient (non-cold-storage) conditions rather than being placed into its required storage condition.\n\n**Immediate Action Taken:**\n- Sample was identified, logged, and transferred to cold storage once the backlog was cleared.\n- Sample was visually inspected for any signs of degradation or condition change prior to logging.\n- Receiving staff were notified of the delay for awareness and to prevent recurrence during the same shift.\n\n**Root Cause (Hypothesis):**\nHypothesis: Insufficient receiving-desk staffing or workflow capacity during a period of high sample volume created a backlog, delaying time-sensitive log-in and storage steps. No documented maximum hold-time limit was readily available to staff to prioritize handling, which may have contributed to the delay not being flagged as urgent in real time.\n\n**Corrective and Preventive Action (CAPA):**\n1. Confirm whether a formal SOP exists specifying maximum ambient hold time for samples prior to cold storage; if none exists, draft and implement one defining acceptable time limits and escalation triggers.\n2. Implement a triage/priority system at the receiving desk so temperature-sensitive samples are logged and stored ahead of non-time-sensitive items during backlogs.\n3. Evaluate staffing levels or workflow bottlenecks at receiving during peak periods; consider cross-training additional staff to assist during surges.\n4. Add a time-stamp check or alert (manual or system-based) that flags samples pending storage beyond a defined threshold (e.g., 15\u201320 minutes).\n5. Retrain receiving staff on the importance of minimizing ambient hold time for cold-chain samples.\n\n**Risk Level:** Medium \u2014 Actual impact on sample integrity is unconfirmed pending stability/quality assessment specific to the sample type; risk is elevated due to lack of a defined and enforced time limit.\n\n**Escalation Needed:** Yes \u2014 No matching SOP defining maximum hold time was found, and the sample-specific stability impact of a 55-minute ambient delay has not been assessed. This should be escalated to QA/laboratory management to (a) confirm sample integrity, (b) determine whether an applicable SOP exists elsewhere, and (c) authorize the CAPA plan above."
+    },
+    {
+      "id": "DEV-CASE-07",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "# Deviation Report\n\n**Deviation ID:** DEV-2026-014\n**Date:** [Insert today's date \u2014 please populate with actual date of filing]\n**Referenced SOP:** None found \u2014 no specific SOP ID for pipette calibration/verification tolerances was available in the corpus at time of drafting. A calibration or equipment-use SOP (e.g., something along the lines of \"SOP-CAL-XXX\") is assumed to exist but was not confirmed. **Please verify and insert correct SOP ID before finalizing.**\n\n**Description:**\nDuring routine use for sample preparation, a pipette was identified as delivering volumes approximately 8% below the labeled/nominal target volume. This was noted during [routine gravimetric check / operator observation / scheduled verification \u2014 *specify actual detection method*]. The deviation was identified on [insert date of discovery] by [insert name/role]. It is not yet confirmed how long the pipette had been operating out of tolerance prior to detection, nor how many samples/batches may have been prepared using this instrument during the affected period.\n\n**Immediate Action Taken:**\n- Pipette was removed from service and quarantined/tagged \"DO NOT USE.\"\n- Affected work area and personnel notified.\n- Preliminary identification of samples/batches potentially prepared using this pipette is underway (scope of impact not yet finalized).\n- Instrument flagged for calibration/verification per applicable equipment procedures.\n\n**Root Cause (Hypothesis):**\n*Unconfirmed \u2014 for investigation.* Possible contributing factors include: mechanical wear or seal degradation, piston/seal contamination, dropped or mishandled unit, calibration interval lapse (calibration due date may have been missed or interval exceeded), or improper technique (e.g., incorrect tip fit, aspiration speed) not related to the instrument itself. Root cause should be confirmed via calibration/service records review and technician interview.\n\n**Corrective and Preventive Action (CAPA):**\n- **Corrective:** Send pipette for calibration/service and re-verification before return to use. Identify and assess all samples/batches processed with this pipette since its last confirmed-good calibration/verification; determine if reprocessing, retesting, or result invalidation is required.\n- **Preventive:** Review calibration schedule/frequency for this pipette and similar units; confirm compliance with due dates. Consider implementing more frequent interim verification checks (e.g., gravimetric spot-checks) between full calibrations. Reinforce training on proper pipetting technique and pre-use checks.\n\n**Risk Level:** Medium\u2013High *(pending impact assessment \u2014 elevate to High if implicated in GxP-critical samples, batch release testing, or regulated submissions; downgrade to Medium if impact is limited to non-critical/internal use samples)*\n\n**Escalation Needed:** **Yes**\n- No governing SOP was located to confirm acceptable tolerance limits, required response actions, or investigation/documentation requirements for pipette accuracy deviations. This should be escalated to QA/Lab Management to (1) confirm or provide the correct referenced SOP, (2) determine investigation scope and impact on prior sample results, and (3) formally close CAPA actions once root cause is confirmed."
+    },
+    {
+      "id": "DEV-CASE-08",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "# Deviation Report\n\n**Deviation ID:** DEV-2026-014\n**Date:** [Insert Today's Date]\n**Referenced SOP:** None found (no SOP provided in corpus governing ambient lab temperature excursions unrelated to cold-storage units)\n\n**Description:**\nThe building's HVAC system experienced a failure overnight, resulting in an elevated ambient laboratory temperature reaching approximately 28\u00b0C for a duration of several hours. The excursion was identified upon staff arrival/facility monitoring alert. No cold-storage units (refrigerators, freezers, incubators, etc.) were reported to be directly affected, and no immediate temperature-sensitive sample or reagent excursions in cold storage have been identified at this time. However, the extended ambient temperature elevation may have implications for any temperature-sensitive materials, reagents, or equipment stored/operated at controlled room temperature (e.g., 15\u201325\u00b0C) outside of dedicated cold-storage units.\n\n**Immediate Action Taken:**\n- Facilities/maintenance notified and HVAC repair initiated.\n- Ambient temperature logs (if available from building monitoring system) pulled to determine exact duration and peak temperature of excursion.\n- Visual inspection conducted of lab area to confirm no cold-storage units were compromised.\n- Any open reagents, standards, or in-process samples stored at controlled room temperature during the excursion window flagged for review by lab personnel.\n- Lab supervisor notified.\n\n**Root Cause (Hypothesis):**\nHypothesis: Mechanical or electrical failure within the building HVAC system (exact cause to be confirmed by facilities/maintenance investigation). Contributing factor may include lack of redundant temperature control or delayed after-hours alerting for ambient (non-cold-storage) temperature excursions.\n\n**Corrective and Preventive Action (CAPA):**\n- Corrective: Facilities to complete root cause investigation of HVAC failure and provide repair/service report.\n- Corrective: Review and document impact assessment on any room-temperature-stored reagents, standards, calibration materials, or equipment (e.g., balances, pH meters) that may have specified operating temperature ranges.\n- Preventive: Evaluate installation of ambient temperature monitoring/alarming (independent of cold-storage monitoring) with after-hours alert capability.\n- Preventive: Establish or request creation of a formal SOP defining acceptable ambient lab temperature ranges, monitoring requirements, and response procedures for HVAC failures affecting non-cold-storage areas.\n- Preventive: Confirm with QA whether an existing controlled-room-temperature SOP applies and, if not, initiate SOP development.\n\n**Risk Level:** Low to Medium\n*(Rationale: No cold-storage units affected and no confirmed sample/reagent degradation; however, ambient excursion duration and lack of governing SOP introduce uncertainty regarding impact on room-temperature-sensitive materials and equipment performance.)*\n\n**Escalation Needed:** Yes\n*(No matching SOP was found governing ambient/room-temperature excursions. Escalate to QA/Lab Management to: (1) assess impact on affected materials/equipment, (2) determine if any batch or test results require review, and (3) initiate SOP gap closure.)*"
+    },
+    {
+      "id": "DEV-CASE-09",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "# Deviation Report\n\n**Deviation ID:** DEV-2026-014\n**Date:** [Insert Today's Date]\n**Referenced SOP:** None found \u2014 please confirm exact SOP ID for balance calibration/tolerance verification (e.g., SOP-CAL-XXX) if one exists in the corpus. Not verified against source documentation.\n\n**Description:**\nDuring routine low-range calibration check, Balance B-04 exhibited a deviation of 0.6 mg from the expected reference standard value at the low-range check point, exceeding the acceptable tolerance limit (tolerance limit not specified in available documentation \u2014 to be confirmed). The balance failed the calibration check and was immediately removed from service.\n\n**Immediate Action Taken:**\n- Balance B-04 tagged \"OUT OF SERVICE\" and physically removed/isolated from active use.\n- Calibration check data recorded and retained.\n- Supervisor/QA notified of the failure.\n- Review initiated of any product, samples, or batches weighed on B-04 since its last successful calibration to assess potential impact.\n\n**Root Cause (Hypothesis):**\n*Unconfirmed \u2014 root cause not yet investigated.* Possible contributing factors may include:\n- Environmental disturbance (vibration, air currents, temperature/humidity fluctuation) at time of check\n- Drift in internal calibration/load cell over time\n- Reference standard weight contamination, damage, or certification expiry\n- Balance leveling issue or placement on non-stable surface\n- Operator technique error during calibration check procedure\n\n**Corrective and Preventive Action (CAPA):**\n1. Escalate to metrology/calibration vendor or qualified technician for full diagnostic servicing of B-04 before return to service.\n2. Verify certification and condition of reference standard weights used in the check.\n3. Confirm environmental conditions (vibration, drafts, temperature) at balance location meet requirements.\n4. Re-calibrate and perform three consecutive successful verification checks before reinstating B-04.\n5. Conduct retrospective review of all data/results generated using B-04 since last passing calibration to determine if any out-of-tolerance impact occurred.\n6. **Locate or establish the governing SOP** for balance calibration tolerances and out-of-tolerance response, since none was identified for this event.\n\n**Risk Level:** Medium\u2013High *(pending impact assessment of prior test results generated on B-04; escalate to High if any released batch/data relied on affected low-range measurements)*\n\n**Escalation Needed:** **Yes** \u2014 No matching SOP was identified/confirmed for this calibration failure scenario, and downstream impact on previously generated data has not yet been assessed. Recommend immediate QA/Metrology and Quality Manager review."
+    },
+    {
+      "id": "DEV-CASE-10",
+      "passed": false,
+      "field_checks": {
+        "deviation_id": true,
+        "date": true,
+        "description": true,
+        "immediate_action": true,
+        "root_cause": true,
+        "capa": true,
+        "risk_level": false,
+        "escalation_field": false
+      },
+      "sop_correctness": false,
+      "referenced_sop": null,
+      "escalation": null,
+      "output": "# Deviation Write-Up\n\n**Deviation ID:** DEV-2026-014\n\n**Date:** [Insert today's date]\n\n**Referenced SOP:** None found \u2014 no SOP ID for chain-of-custody discrepancy handling was located in the corpus. If a Sample Receipt/Chain-of-Custody SOP exists (e.g., SOP-COC-XXX or SOP-SR-XXX), please confirm the exact ID so this record can be updated and properly referenced.\n\n**Description:**\nUpon receipt of an incoming sample shipment, the accompanying chain-of-custody (COC) form documented a total of 6 vials for the associated sample set. Upon physical inspection and count by receiving personnel, only 5 vials were present in the shipment. The discrepancy of 1 vial was identified at the time of receipt, prior to sample log-in and accessioning into the LIMS.\n\n**Immediate Action Taken:**\n- Receiving personnel halted standard log-in and did not accession the shipment as complete.\n- The discrepancy was documented in real time on the COC form and receiving log, noting \"5 of 6 vials received.\"\n- Shipping container, packaging materials, and void spaces were inspected to rule out a vial being lodged, broken, or missed.\n- The sender/submitting party was notified immediately to report the shortage and request confirmation of original vial count and shipping manifest.\n- Sample set was placed on hold pending resolution; no analysis was initiated on the incomplete set.\n\n**Root Cause (Hypothesis):**\nRoot cause is not yet confirmed. Possible hypotheses include:\n1. Clerical/transcription error on the COC form at the point of origin (6 recorded but only 5 actually packaged).\n2. Vial lost or misplaced during packaging or transit.\n3. Vial breakage during shipment with fragments not recovered (packaging inspection did not confirm this, but cannot be fully excluded).\n\n**Corrective and Preventive Action (CAPA):**\n- **Corrective:** Obtain written confirmation from the sender regarding the original vial count and shipping details; determine whether a replacement/re-ship of the missing vial is needed or whether the COC form requires correction.\n- **Preventive:**\n  - Recommend implementing or reinforcing a formal SOP for chain-of-custody discrepancy handling, including required notifications, hold procedures, and documentation steps, if one does not already exist.\n  - Consider requiring a secondary count verification (e.g., photo documentation at origin, or dual sign-off) before shipment to reduce transcription/count errors upstream.\n  - Reinforce training for receiving staff on immediate discrepancy documentation and shipment hold procedures.\n\n**Risk Level:** Medium\n*(Elevated from Low because sample integrity/count discrepancies can affect data completeness and traceability; not High because the issue was caught prior to log-in/analysis and no testing was compromised.)*\n\n**Escalation Needed:** Yes \u2014 escalation is required both because (a) no matching SOP was found in the corpus for chain-of-custody discrepancies, and (b) sender confirmation and possible re-shipment decisions require supervisory/QA involvement before the sample set can be released for analysis."
+    }
+  ]
+}
