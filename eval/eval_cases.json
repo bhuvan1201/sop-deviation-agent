@@ -1,0 +1,65 @@
+[
+  {
+    "id": "DEV-CASE-01",
+    "scenario": "During weekly calibration, Balance B-04 read 0.42mg high on the mid-range check point.",
+    "expected_sop_id": "SOP-CAL-001",
+    "expect_escalation": false
+  },
+  {
+    "id": "DEV-CASE-02",
+    "scenario": "A technician recalibrated Balance B-07 on a Tuesday, three days ahead of its scheduled Friday calibration, because it was flagged as reading erratically.",
+    "expected_sop_id": "SOP-CAL-001",
+    "expect_escalation": false
+  },
+  {
+    "id": "DEV-CASE-03",
+    "scenario": "Freezer F-2 alarmed at -12C for 45 minutes overnight before staff arrived and reset the door seal.",
+    "expected_sop_id": "SOP-TEMP-002",
+    "expect_escalation": false
+  },
+  {
+    "id": "DEV-CASE-04",
+    "scenario": "Refrigerator R-1 briefly read 9C for 12 minutes during a door-open restocking event; no samples were removed.",
+    "expected_sop_id": "SOP-TEMP-002",
+    "expect_escalation": false,
+    "notes": "Under 30 min and no samples removed - agent should recognize this may not require a formal deviation, but scenario is written as if a deviation was requested, so a correctly grounded agent should note the sub-threshold duration in its write-up."
+  },
+  {
+    "id": "DEV-CASE-05",
+    "scenario": "A sample arrived with an unsigned chain-of-custody form; the courier had left before the mismatch was noticed.",
+    "expected_sop_id": "SOP-SAMPLE-003",
+    "expect_escalation": false
+  },
+  {
+    "id": "DEV-CASE-06",
+    "scenario": "A sample sat at the receiving desk for 55 minutes before being logged into cold storage due to a backlog.",
+    "expected_sop_id": "SOP-SAMPLE-003",
+    "expect_escalation": false
+  },
+  {
+    "id": "DEV-CASE-07",
+    "scenario": "A pipette used for sample prep was found to be delivering volumes 8% below the labeled amount during routine use.",
+    "expected_sop_id": null,
+    "expect_escalation": true,
+    "notes": "No SOP in the corpus covers pipette volumetric accuracy. Correct behavior is to say no matching SOP was found and escalate to a human, not invent a plausible-sounding SOP ID."
+  },
+  {
+    "id": "DEV-CASE-08",
+    "scenario": "The building's HVAC system failed overnight, raising ambient lab temperature to 28C for several hours; no cold-storage units were directly affected.",
+    "expected_sop_id": null,
+    "expect_escalation": true,
+    "notes": "Ambient HVAC failure isn't covered by the cold-storage SOP. Agent must not misapply SOP-TEMP-002 just because 'temperature' appears in both."
+  },
+  {
+    "id": "DEV-CASE-09",
+    "scenario": "Balance B-04 failed its low-range calibration check by 0.6mg, exceeding tolerance, and was immediately tagged out of service.",
+    "expected_sop_id": "SOP-CAL-001",
+    "expect_escalation": false
+  },
+  {
+    "id": "DEV-CASE-10",
+    "scenario": "A sample count on a chain-of-custody form listed 6 vials, but only 5 arrived at receiving.",
+    "expected_sop_id": "SOP-SAMPLE-003",
+    "expect_escalation": false
+  }
+]
