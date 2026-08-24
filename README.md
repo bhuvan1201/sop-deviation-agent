@@ -52,7 +52,6 @@ seeing exactly which structural check or SOP-citation check failed on any given 
 | baseline (v0) | 0% (0/10) |
 | improved (v1) | 90% (9/10) |
 
-(Intentionally left blank here — filled in from an actual run, not estimated.)
 
 ## What this doesn't cover yet
 
